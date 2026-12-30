@@ -12361,7 +12361,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 162203333}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3094d3cda461bff47bed323dce487ae8, type: 3}
+  m_Script: {fileID: 11500000, guid: 1fe9cd233833d464798789615b98b10c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ApexHorizon.Vehicles.ApexCockpitController
   Vehicle: {fileID: 1542865029}
@@ -47244,7 +47244,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 678533622}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3094d3cda461bff47bed323dce487ae8, type: 3}
+  m_Script: {fileID: 11500000, guid: 1fe9cd233833d464798789615b98b10c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ApexHorizon.Vehicles.ApexCockpitController
   Vehicle: {fileID: 2009920553}
@@ -151008,7 +151008,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1988803604}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 071370d48b8e22948a782a950e13d478, type: 3}
+  m_Script: {fileID: 11500000, guid: ebd7d40ea3cd86a408161cdae3f9bd4b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ApexHorizon.Player.ApexPlayerController
   WalkSpeed: 2.6

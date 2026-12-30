@@ -744,6 +744,12 @@ namespace ApexHorizon.Vehicles
         private static void SafeDestroy(UnityEngine.Object obj)
         {
             if (obj == null) return;
+            if (obj is Collider col)
+            {
+                col.enabled = false;
+                UnityEngine.Object.DestroyImmediate(col);
+                return;
+            }
             if (Application.isPlaying) UnityEngine.Object.Destroy(obj);
             else UnityEngine.Object.DestroyImmediate(obj);
         }
