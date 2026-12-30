@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/ApexHorizon/Scenes/ApexHorizon_Main.unity
+    guid: 59857761a50632b46845420be779a44b
+  - enabled: 1
+    path: Assets/ApexHorizon/Scenes/District_Downtown.unity
+    guid: 1b66efbdaa9667546b68ca08ac339882
+  - enabled: 1
+    path: Assets/ApexHorizon/Scenes/District_Circuit.unity
+    guid: 053c8dbb50b836142b7db29f22a4b536
+  - enabled: 1
+    path: Assets/ApexHorizon/Scenes/District_Mountain.unity
+    guid: 4ebd6ed93becc3d4eb1785bdc16033b3
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

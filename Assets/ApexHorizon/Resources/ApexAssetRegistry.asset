@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3381556730e4b2429fb8edcebd2686d, type: 3}
+  m_Name: ApexAssetRegistry
+  m_EditorClassIdentifier: Assembly-CSharp::ApexHorizon.Core.ApexAssetRegistry
+  Vehicles:
+  - vehicleId: khronos_concept
+    sourcePath: Assets/ThirdParty/Khronos/CarConcept/CarConcept.glb
+    license: Khronos Car Concept (CC BY 4.0, Darmstadt Graphics Group / Eric Chadwick)
+    modelPrefab: {fileID: -63400509717404500, guid: 13a00a7f0847d194a9fa1ec560f132b6, type: 3}
+  - vehicleId: kenney_sedan
+    sourcePath: Assets/ThirdParty/Kenney/CarKit/FBX/sedan.fbx
+    license: Kenney Car Kit 3.1 (CC0 1.0)
+    modelPrefab: {fileID: 919132149155446097, guid: b636822b09c016d4aab154ebd6e884d5, type: 3}
+  - vehicleId: kenney_hatchback_sports
+    sourcePath: Assets/ThirdParty/Kenney/CarKit/FBX/hatchback-sports.fbx
+    license: Kenney Car Kit 3.1 (CC0 1.0)
+    modelPrefab: {fileID: 919132149155446097, guid: 27d34edbdf41e5e42afc6b5099281e1c, type: 3}
+  - vehicleId: kenney_sedan_sports
+    sourcePath: Assets/ThirdParty/Kenney/CarKit/FBX/sedan-sports.fbx
+    license: Kenney Car Kit 3.1 (CC0 1.0)
+    modelPrefab: {fileID: 919132149155446097, guid: cc440ea7ae312da4f91a56a1113d6b4e, type: 3}
+  - vehicleId: kenney_suv
+    sourcePath: Assets/ThirdParty/Kenney/CarKit/FBX/suv.fbx
+    license: Kenney Car Kit 3.1 (CC0 1.0)
+    modelPrefab: {fileID: 919132149155446097, guid: 25af7d26e0ad17b46b2b11c99cde89d6, type: 3}
+  - vehicleId: kenney_suv_luxury
+    sourcePath: Assets/ThirdParty/Kenney/CarKit/FBX/suv-luxury.fbx
+    license: Kenney Car Kit 3.1 (CC0 1.0)
+    modelPrefab: {fileID: 919132149155446097, guid: a4a78be5e72060742b7b8f7e3ec60b48, type: 3}
+  - vehicleId: kenney_race
+    sourcePath: Assets/ThirdParty/Kenney/CarKit/FBX/race.fbx
+    license: Kenney Car Kit 3.1 (CC0 1.0)
+    modelPrefab: {fileID: 919132149155446097, guid: aad93a04b2292f94d9661b33647d8c51, type: 3}
+  - vehicleId: kenney_race_future
+    sourcePath: Assets/ThirdParty/Kenney/CarKit/FBX/race-future.fbx
+    license: Kenney Car Kit 3.1 (CC0 1.0)
+    modelPrefab: {fileID: 919132149155446097, guid: ea865dc3f881edd4b96e3c561c4f84e9, type: 3}
+  - vehicleId: kenney_police
+    sourcePath: Assets/ThirdParty/Kenney/CarKit/FBX/police.fbx
+    license: Kenney Car Kit 3.1 (CC0 1.0)
+    modelPrefab: {fileID: 919132149155446097, guid: 4e66f7833bc40424dbe9470613f299a2, type: 3}
+  - vehicleId: kenney_taxi
+    sourcePath: Assets/ThirdParty/Kenney/CarKit/FBX/taxi.fbx
+    license: Kenney Car Kit 3.1 (CC0 1.0)
+    modelPrefab: {fileID: 919132149155446097, guid: 2d330f842e7ff80418e7f43422cbad83, type: 3}
+  - vehicleId: kenney_van
+    sourcePath: Assets/ThirdParty/Kenney/CarKit/FBX/van.fbx
+    license: Kenney Car Kit 3.1 (CC0 1.0)
+    modelPrefab: {fileID: 919132149155446097, guid: 01327c438c55ba345b3a05fd0fd79c7b, type: 3}
+  - vehicleId: kenney_delivery
+    sourcePath: Assets/ThirdParty/Kenney/CarKit/FBX/delivery.fbx
+    license: Kenney Car Kit 3.1 (CC0 1.0)
+    modelPrefab: {fileID: 919132149155446097, guid: 85f8ecfb8a4a35049b19d313f62d931e, type: 3}
+  - vehicleId: kenney_truck
+    sourcePath: Assets/ThirdParty/Kenney/CarKit/FBX/truck.fbx
+    license: Kenney Car Kit 3.1 (CC0 1.0)
+    modelPrefab: {fileID: 919132149155446097, guid: d489dba9237214747a6cca96a52001b6, type: 3}
+  - vehicleId: kenney_ambulance
+    sourcePath: Assets/ThirdParty/Kenney/CarKit/FBX/ambulance.fbx
+    license: Kenney Car Kit 3.1 (CC0 1.0)
+    modelPrefab: {fileID: 919132149155446097, guid: 20a377bb2cc6467408d57005e1b7687f, type: 3}
+  - vehicleId: kenney_firetruck
+    sourcePath: Assets/ThirdParty/Kenney/CarKit/FBX/firetruck.fbx
+    license: Kenney Car Kit 3.1 (CC0 1.0)
+    modelPrefab: {fileID: 919132149155446097, guid: f893f18ad2e262d47b67b2582904a4af, type: 3}
+  - vehicleId: kenney_garbage_truck
+    sourcePath: Assets/ThirdParty/Kenney/CarKit/FBX/garbage-truck.fbx
+    license: Kenney Car Kit 3.1 (CC0 1.0)
+    modelPrefab: {fileID: 919132149155446097, guid: 424503182ff202a469fedac5281a02b4, type: 3}
+  BuildingLarge: {fileID: 919132149155446097, guid: 6923bc78b5d21de488c4f12a24e96487, type: 3}
+  BuildingMedium: {fileID: 919132149155446097, guid: f216230e9a0ef094bb22cb740186f3f0, type: 3}
+  BuildingSmall: {fileID: 919132149155446097, guid: d6574d55c863db74094e255938423f9c, type: 3}
+  Street2Lane: {fileID: 919132149155446097, guid: 1500edd12b88bf5469d12e1417b64d76, type: 3}
+  Street4WayIntersection: {fileID: 919132149155446097, guid: 8614c89e10c4a594a9ac12bf67000116, type: 3}
+  StreetTIntersection: {fileID: 919132149155446097, guid: 5665a4e7027530045bbfe1c0da6ec1f0, type: 3}
+  StreetAsphalt9x9: {fileID: 919132149155446097, guid: 913f564d7d6b9224a8f8ce37c7260a7e, type: 3}
+  SidewalkStraight: {fileID: 919132149155446097, guid: 94770dec07c50d34f96dccf9954da48e, type: 3}
+  PropPlanter: {fileID: 919132149155446097, guid: 1fe701b29e5c7b34b9a0063130db7796, type: 3}
+  PropBollard: {fileID: 919132149155446097, guid: df16d0603fd37994f91677719feaa909, type: 3}
+  PetrolCanopySection: {fileID: -8724859918152972831, guid: c312935e4f6081c44b46be6439bd95ba, type: 3}
+  PetrolCanopyColumn: {fileID: -8016611045785842648, guid: 4117538bb02107c4d8e3a15bd5d8a41c, type: 3}
+  PetrolFuelPump: {fileID: 128164777175571934, guid: 6df778b82b5fbd8479fdcb63c723f52b, type: 3}
+  PetrolPumpIsland: {fileID: 183272888922415940, guid: 96dcc2bbeab9201499081f50eb0c1e17, type: 3}
+  RoadStraight: {fileID: 919132149155446097, guid: 1bb547692d748d345a1350644bce7ee0, type: 3}
+  RoadStraightBarrier: {fileID: 919132149155446097, guid: 234def0019bfd8146b515e8c2737ecf6, type: 3}
+  RoadCrossroad: {fileID: 919132149155446097, guid: 915775dca3326f342babba74a47c10db, type: 3}
+  RoadCurve: {fileID: 919132149155446097, guid: fe12d0b946fee774f871954846d6ddc8, type: 3}
+  RoadBridge: {fileID: 919132149155446097, guid: 3b823d4a27091b34d8a196c56106ab83, type: 3}
+  StreetLightCurved: {fileID: 919132149155446097, guid: f75924a4152436a488ae9d18e605a1ea, type: 3}
+  StreetLightDouble: {fileID: 919132149155446097, guid: cabb4901e49436e4887c133b6eab8675, type: 3}
+  TrafficLightHanging: {fileID: 919132149155446097, guid: b5d51b8eb25795443985db8adedafd20, type: 3}
+  ConstructionBarrier: {fileID: 919132149155446097, guid: 05d3d77a9bb57ef44962774721177a50, type: 3}

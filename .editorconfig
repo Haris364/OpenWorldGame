@@ -1,0 +1,8 @@
+root = true
+
+# Silence Unity 6.7 Roslyn analyzer noise in third-party Unity glTFast 6.14.1 package
+# without modifying third-party source files. All warnings in Assets/ApexHorizon remain enabled.
+[Packages/com.unity.cloud.gltfast/**.cs]
+dotnet_diagnostic.UAL0010.severity = none
+dotnet_diagnostic.UAL0013.severity = none
+dotnet_diagnostic.UAC1010.severity = none

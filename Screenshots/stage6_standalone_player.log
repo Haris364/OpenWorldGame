@@ -1,0 +1,63 @@
+Mono path[0] = 'D:/Games/Car_Empiar/Builds/Windows/ApexHorizon_Data/Managed'
+Mono config path = 'D:/Games/Car_Empiar/Builds/Windows/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Found 2 interfaces on host : 0) 172.27.48.1 1) 192.168.100.5
+Player connection [23304]  Target information:
+
+Player connection [23304]  * "[IP] 172.27.48.1 [Port] 55000 [Flags] 2 [Guid] 3731539168 [EditorId] 482737949 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-HNFU5UQ) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] Apex Horizon" 
+
+Player connection [23304]  * "[IP] 192.168.100.5 [Port] 55000 [Flags] 2 [Guid] 3731539168 [EditorId] 482737949 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-HNFU5UQ) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] Apex Horizon" 
+
+Player connection [23304] Started UDP target info broadcast (1) on [225.0.0.222:54997].
+
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.7.1f1 (d6f3d73be958)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path D:/Games/Car_Empiar/Builds/Windows/ApexHorizon_Data/UnitySubsystems
+[D3D12 Device Filter] Vendor Name: Intel
+[D3D12 Device Filter] Device Name: Intel(R) HD Graphics 620
+[D3D12 Device Filter] Driver Version: 31.0.101.2140
+[D3D12 Device Filter] Feature Level: 12.1
+[D3D12 Device Filter] Graphics Memory: 4033 MB
+[D3D12 Device Filter] Processor Count: 4
+[D3D12 Device Filter] Device Type: Integrated
+[D3D12 Device Filter] D3D12 API denied by user filter: {"Processor Count Comparator": Less Than Or Equal To"Processor Count": "4", "Device Type:": Do Not Care}
+GfxDevice: creating device client; kGfxThreadingModeClientWorkerJobs
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) HD Graphics 620 (ID=0x5916)
+    Vendor:   Intel
+    VRAM:     4033 MB
+    Driver:   31.0.101.2140
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.094 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+<RI> Initializing input.
+Using Windows.Gaming.Input
+UnloadTime: 4.752300 ms
+[ApexHorizon][RuntimeCheck] BakedWorld=True | ActiveVehicle=khronos_concept | PlayerMeshFilters=108 | SceneMeshRenderers=1205 | RegistryLoaded=True | RegisteredVehicles=16
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+ApexHorizon.Core.ApexGameManager:BootstrapAllSystems () (at D:/Games/Car_Empiar/_BatchCache/Assets/ApexHorizon/Scripts/Core/ApexGameManager.cs:152)
+ApexHorizon.Core.ApexGameManager:Awake () (at D:/Games/Car_Empiar/_BatchCache/Assets/ApexHorizon/Scripts/Core/ApexGameManager.cs:48)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+CodeReloadManager destroyed
+PlayerConnection::Cleanup##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1798565474640,"processId":13580,"allocatedMemory":607719,"memoryLabels":[{"Default":3840},{"Thread":4432},{"Manager":534740},{"GfxDevice":144},{"GfxThread":13056},{"Physics":5760},{"Serialization":17000},{"Input":2440},{"BaseObject":47632},{"String":1424},{"PoolAlloc":576},{"TypeTree":2048},{"ScriptManager":5568},{"CodeReload":440},{"CloudService":288},{"WebRequest":4110},{"VR":2024},{"Video":144},{"NativeArray":3468},{"Subsystems":96},{"Gui":97}]}
