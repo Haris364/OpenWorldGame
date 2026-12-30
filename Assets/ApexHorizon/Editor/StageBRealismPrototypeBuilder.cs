@@ -420,9 +420,9 @@ namespace ApexHorizon.Editor
             EditorSceneManager.SaveScene(scene, PrototypeScenePath);
 
             // Count shaders compiled cleanly & geometry metrics
-            int totalRenderers = UnityEngine.Object.FindObjectsByType<Renderer>(FindObjectsSortMode.None).Length;
+            int totalRenderers = UnityEngine.Object.FindObjectsByType<Renderer>().Length;
             int totalTris = 0;
-            foreach (var mf in UnityEngine.Object.FindObjectsByType<MeshFilter>(FindObjectsSortMode.None))
+            foreach (var mf in UnityEngine.Object.FindObjectsByType<MeshFilter>())
                 if (mf.sharedMesh != null) totalTris += mf.sharedMesh.triangles.Length / 3;
 
             var lines = new List<string>

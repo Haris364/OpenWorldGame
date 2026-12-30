@@ -5,6 +5,7 @@ using ApexHorizon.World;
 
 namespace ApexHorizon.AI
 {
+    [System.Serializable]
     public struct SidewalkWaypoint
     {
         public Vector3 Position;

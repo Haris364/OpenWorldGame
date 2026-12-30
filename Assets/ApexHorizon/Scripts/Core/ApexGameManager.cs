@@ -1,3 +1,4 @@
+// Apex Horizon unified game manager
 using UnityEngine;
 using UnityEngine.InputSystem;
 using ApexHorizon.Player;

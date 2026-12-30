@@ -103,12 +103,12 @@ namespace ApexHorizon.Editor
             AssetDatabase.Refresh();
 
             // Write Stage 2 Structural Report & Capture Real Rendered Screenshots!
-            int totalGOs = UnityEngine.Object.FindObjectsByType<GameObject>(FindObjectsSortMode.None).Length;
-            int meshRenderers = UnityEngine.Object.FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None).Length;
-            int meshFilters = UnityEngine.Object.FindObjectsByType<MeshFilter>(FindObjectsSortMode.None).Length;
-            int terrains = UnityEngine.Object.FindObjectsByType<Terrain>(FindObjectsSortMode.None).Length;
-            int colliders = UnityEngine.Object.FindObjectsByType<Collider>(FindObjectsSortMode.None).Length;
-            int lights = UnityEngine.Object.FindObjectsByType<Light>(FindObjectsSortMode.None).Length;
+            int totalGOs = UnityEngine.Object.FindObjectsByType<GameObject>().Length;
+            int meshRenderers = UnityEngine.Object.FindObjectsByType<MeshRenderer>().Length;
+            int meshFilters = UnityEngine.Object.FindObjectsByType<MeshFilter>().Length;
+            int terrains = UnityEngine.Object.FindObjectsByType<Terrain>().Length;
+            int colliders = UnityEngine.Object.FindObjectsByType<Collider>().Length;
+            int lights = UnityEngine.Object.FindObjectsByType<Light>().Length;
 
             string shotDir = Path.Combine(Directory.GetCurrentDirectory(), "Screenshots");
             Directory.CreateDirectory(shotDir);
@@ -579,20 +579,20 @@ namespace ApexHorizon.Editor
             }
 
             // 1. No duplicate world generation when BuildWorld() is invoked on baked scene
-            int initialGOs = UnityEngine.Object.FindObjectsByType<GameObject>(FindObjectsSortMode.None).Length;
+            int initialGOs = UnityEngine.Object.FindObjectsByType<GameObject>().Length;
             var world = UnityEngine.Object.FindAnyObjectByType<OpenWorldBuilder>();
             if (world != null) world.BuildWorld();
-            int afterGOs = UnityEngine.Object.FindObjectsByType<GameObject>(FindObjectsSortMode.None).Length;
-            int worldBuilders = UnityEngine.Object.FindObjectsByType<OpenWorldBuilder>(FindObjectsSortMode.None).Length;
+            int afterGOs = UnityEngine.Object.FindObjectsByType<GameObject>().Length;
+            int worldBuilders = UnityEngine.Object.FindObjectsByType<OpenWorldBuilder>().Length;
             Check("No Duplicate World Generation", world != null && world.IsBakedInScene && worldBuilders == 1 && afterGOs == initialGOs,
                 $"OpenWorldBuilder count={worldBuilders}, IsBakedInScene={world?.IsBakedInScene}, GOs before={initialGOs}, after={afterGOs}.");
 
             // 2. No missing scripts or null meshes
             int missingScripts = 0;
-            foreach (var go in UnityEngine.Object.FindObjectsByType<GameObject>(FindObjectsSortMode.None))
+            foreach (var go in UnityEngine.Object.FindObjectsByType<GameObject>())
                 missingScripts += GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(go);
             int nullMeshes = 0;
-            foreach (var mf in UnityEngine.Object.FindObjectsByType<MeshFilter>(FindObjectsSortMode.None))
+            foreach (var mf in UnityEngine.Object.FindObjectsByType<MeshFilter>())
                 if (mf.sharedMesh == null) nullMeshes++;
             Check("No Missing References or Null Meshes", missingScripts == 0 && nullMeshes == 0,
                 $"Missing scripts={missingScripts}, null MeshFilters={nullMeshes}.");
@@ -602,7 +602,7 @@ namespace ApexHorizon.Editor
             RaycastHit hitDown = default;
             bool roadHit = car != null && Physics.Raycast(car.transform.position + Vector3.up * 2f, Vector3.down, out hitDown, 6f);
             int buildingColliders = 0;
-            foreach (var col in UnityEngine.Object.FindObjectsByType<Collider>(FindObjectsSortMode.None))
+            foreach (var col in UnityEngine.Object.FindObjectsByType<Collider>())
                 if (col.transform.root.name == "ApexOpenWorld" && col.name.Contains("Building")) buildingColliders++;
             Check("Road & Building Collisions", roadHit && buildingColliders > 0,
                 $"Ground raycast hit={(roadHit ? hitDown.collider.name : "NONE")}, building colliders={buildingColliders}.");
